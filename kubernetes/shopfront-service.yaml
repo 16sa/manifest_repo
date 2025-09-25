@@ -31,7 +31,8 @@ spec:
     spec:
       containers:
       - name: shopfront
-        image: Your_Docker_Username/shopfront:latest
+        image: $DOCKERHUB_USERNAME/shopfront:$IMAGE_TAG
+
         ports:
         - containerPort: 8010
         livenessProbe:

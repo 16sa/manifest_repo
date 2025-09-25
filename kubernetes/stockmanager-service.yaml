@@ -31,7 +31,8 @@ spec:
     spec:
       containers:
       - name: stockmanager
-        image: Your_Docker_Username/stockmanager:latest
+        image: $DOCKERHUB_USERNAME/stockmanager:$IMAGE_TAG
+
         ports:
         - containerPort: 8030
         livenessProbe:

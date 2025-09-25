@@ -31,7 +31,8 @@ spec:
     spec:
       containers:
       - name: productcatalogue
-        image: Your_Docker_Username/productcatalogue:latest
+        image: $DOCKERHUB_USERNAME/productcatalogue:$IMAGE_TAG
+
         ports:
         - containerPort: 8020
         livenessProbe:
