@@ -1,19 +1,15 @@
 replicaCount: 1
-
 image:
-  repository: productcatalogue
-  tag: latest
+  repository: safach/productcatalogue
+  tag: 87108d0b
   pullPolicy: IfNotPresent
-
 service:
   type: NodePort
   port: 8020
-
 livenessProbe:
   path: /healthcheck
   port: 8025
   initialDelaySeconds: 30
   timeoutSeconds: 1
-
 # Optional environment variables
 env: []
