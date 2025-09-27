@@ -1,4 +1,5 @@
 replicaCount: 1
+enabled: true
 image:
   repository: safach/productcatalogue
   tag: d9d8ce86
