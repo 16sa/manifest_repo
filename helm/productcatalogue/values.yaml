@@ -1,7 +1,7 @@
 replicaCount: 1
 image:
   repository: safach/productcatalogue
-  tag: 57042cbc
+  tag: 84b6cac5
   pullPolicy: IfNotPresent
 service:
   type: NodePort
