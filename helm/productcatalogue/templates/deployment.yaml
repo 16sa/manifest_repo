@@ -1,4 +1,3 @@
-{{- if .Values.enabled }}
 apiVersion: apps/v1
 kind: Deployment
 metadata:
@@ -31,5 +30,4 @@ spec:
 {{- range .Values.env }}
             - name: {{ .name }}
               value: {{ .value }}
-{{- end }}
 {{- end }}
