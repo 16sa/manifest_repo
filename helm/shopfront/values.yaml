@@ -1,18 +1,14 @@
 replicaCount: 1
-
 image:
-  repository: shopfront
-  tag: latest
+  repository: safach/shopfront
+  tag: 5798e17d
   pullPolicy: IfNotPresent
-
 service:
   type: NodePort
   port: 8010
-
 livenessProbe:
   path: /health
   port: 8010
   initialDelaySeconds: 30
   timeoutSeconds: 1
-
 env: []
